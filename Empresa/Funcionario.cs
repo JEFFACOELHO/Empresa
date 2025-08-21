@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Empresa
+{
+    public class Funcionario
+    {
+        public string Nome;
+        public int Idade;
+
+        public virtual double comissao()
+        {
+            return 5000;
+        }
+
+
+    }
+       
+}
